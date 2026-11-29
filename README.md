@@ -1,7 +1,7 @@
 # GDIM 31 Final: 2D
 ## Devlogs
 ### Milestone 1
-TODO.
+For Milestone 1, I made a room with furniture and platforms. One challenge was making the bookshelves solid so the cat can jump onto them. At first, I only make the tops had colliders. But I wanted the whole bookshelves to block the cat. So I change the colliders to cover the whole bookshelves. And I tested jumping onto them. I also make background decorations separate so they would not block movement. I learned that I need to check how objects look and also how the player would interacts with them.
 
 ### Milestone 2
 TODO.
@@ -9,10 +9,14 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-TODO.
+Game: https://qingw7.itch.io/final-milestone-1
+
+The gameplay worked well, and I didn’t run into any problems while playing. One small visual issue is that some of the wall tiles don’t line up.
 
 #### Report 2
-TODO.
+Game: https://tra1026.itch.io/final2d-0
+
+The scene felt a little empty because there were no platforms or background decorations. I think adding platforms to jump on and some background details would make it more interesting to explore.
 
 ### Milestone 2
 #### Report 1
